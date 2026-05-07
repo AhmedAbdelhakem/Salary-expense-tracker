@@ -1,0 +1,8 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "dart.flutterJavaHome": "C:\\Program Files\\Android\\Android Studio1\\jbr",
+    "java.home": "C:\\Program Files\\Android\\Android Studio1\\jbr",
+    "dart.env": {
+        "JAVA_HOME": "C:\\Program Files\\Android\\Android Studio1\\jbr"
+    }
+}
