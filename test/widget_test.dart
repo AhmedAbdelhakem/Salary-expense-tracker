@@ -19,8 +19,9 @@ void main() {
     Hive.registerAdapter(SettingsModelAdapter());
   });
 
-  // In-memory boxes (bytes:) need no disk path, so the test runs the same
-  // startup as main() without path_provider.
+  // Mirrors main()'s Hive adapters and boxes, opened in memory (bytes:) so no
+  // disk path is needed. Does not run main(): NotificationService, path_provider
+  // and SystemChrome are skipped, and main()'s literal box names are not checked.
   setUp(() async {
     await Hive.openBox<ExpenseModel>(AppConstants.expensesBoxName,
         bytes: Uint8List(0));
